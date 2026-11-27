@@ -1,1 +1,2 @@
 *.bat -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+BubbleCorrector/downloads/BubbleCorrector-Windows-x64.zip filter=lfs diff=lfs merge=lfs -text
