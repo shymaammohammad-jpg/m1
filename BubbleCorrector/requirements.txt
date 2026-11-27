@@ -1,0 +1,5 @@
+PySide6-Essentials==6.8.3
+opencv-python-headless==4.11.0.86
+numpy==2.2.6
+pypdfium2==4.30.0
+openpyxl==3.1.5
